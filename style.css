@@ -744,3 +744,110 @@ button:hover {
         padding: 20px 15px;
     }
 }
+
+
+/* RELIEVE OF NATURE - LUXURY BRAND IDENTITY */
+
+:root {
+    --rainforest-green: #082d1c;
+    --luxury-gold: #d9b65b;
+    --soft-ivory: #fff7e4;
+}
+
+/* Reinforced brand logo */
+
+.brand-logo {
+    display: block;
+    height: 90px;
+    width: auto;
+    max-width: 150px;
+    object-fit: contain;
+}
+
+/* Website header */
+
+header {
+    background: var(--rainforest-green);
+    color: var(--luxury-gold);
+    border-bottom: 2px solid var(--luxury-gold);
+}
+
+header nav a {
+    color: var(--luxury-gold);
+    text-decoration: none;
+    font-weight: 500;
+}
+
+header nav a:hover {
+    color: var(--soft-ivory);
+}
+
+/* Luxury homepage introduction */
+
+.luxury-intro {
+    background: var(--rainforest-green);
+    text-align: center;
+    padding: 30px 20px;
+    margin: 0;
+}
+
+.brand-identity {
+    color: var(--luxury-gold);
+    font-size: 13px;
+    letter-spacing: 3px;
+    font-weight: 600;
+}
+
+.luxury-intro h1 {
+    color: var(--luxury-gold);
+    font-family: Georgia, serif;
+    font-size: clamp(30px, 4vw, 48px);
+    margin: 12px 0;
+}
+
+.luxury-tagline {
+    color: var(--soft-ivory);
+    font-family: Georgia, serif;
+    font-size: 20px;
+    font-style: italic;
+}
+
+/* Gold shopping button */
+
+.gold-shop-button {
+    display: inline-block;
+    background: var(--luxury-gold);
+    color: var(--rainforest-green);
+    padding: 13px 28px;
+    margin-top: 15px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background 0.3s ease;
+}
+
+.gold-shop-button:hover {
+    background: var(--soft-ivory);
+}
+
+/* Mobile adjustments */
+
+@media (max-width: 768px) {
+    .brand-logo {
+        height: 65px;
+        max-width: 110px;
+    }
+
+    .luxury-intro {
+        padding: 22px 15px;
+    }
+
+    .brand-identity {
+        font-size: 11px;
+        letter-spacing: 2px;
+    }
+
+    .luxury-tagline {
+        font-size: 17px;
+    }
+}
