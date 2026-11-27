@@ -1142,3 +1142,34 @@ Add luxury legal page styling
         margin-top: 25px;
     }
 }
+
+
+/* FINAL LUXURY FOOTER COLOUR CORRECTION */
+
+footer.ron-footer {
+    background: #082d1c !important;
+    background-image: none !important;
+    color: #fff7e4 !important;
+    padding: 45px 5% 20px;
+}
+
+footer.ron-footer p,
+footer.ron-footer a {
+    color: #fff7e4 !important;
+}
+
+footer.ron-footer h3,
+footer.ron-footer h4,
+footer.ron-footer .ron-footer-slogan,
+footer.ron-footer .ron-footer-philosophy,
+footer.ron-footer .ron-footer-trust a {
+    color: #d9b65b !important;
+}
+
+footer.ron-footer a:hover {
+    color: #d9b65b !important;
+}
+
+footer.ron-footer .ron-footer-bottom {
+    border-top: 1px solid #d9b65b;
+}
