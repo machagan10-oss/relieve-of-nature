@@ -48,7 +48,22 @@
     Discover nature-powered skincare designed to nourish, restore, and elevate your skin.
   </p>
 </section
+<section style="background:#082d1c; color:#fff7e4;
+text-align:center; padding:25px 20px; margin:20px auto;
+border:1px solid #d9b65b; border-radius:8px;
+max-width:1100px;">
 
+    <h2 style="color:#d9b65b; margin-top:0;">
+        Collection Availability
+    </h2>
+
+    <p>Our botanical skincare collection is temporarily unavailable for purchase.</p>
+
+    <p>We are completing our final product quality and safety preparations.</p>
+
+    <p>Thank you for your patience and interest in Relieve of Nature.</p>
+
+</section>
 <div class="product">
  <div class="products">
    <h3>Botanical Face Cream</h3>
@@ -63,7 +78,7 @@
 
   <p>Hydrating botanical blend for smooth, radiant skin.</p>
 
-   <select id="faceCream">
+   <select id="faceCream" disabled>
 <option value="https://buy.stripe.com/6oUfZhe4y96U4p8b6N1wY0e">
   120ml - £75
 </option> 
@@ -74,10 +89,15 @@
   </select>
 
   <p style="font-size:13px; color:#b48a5a; font-weight:500;">
-  Limited availability • Small batch production
+  Temporarily unavailable • Small batch production
 </p>
-<button onclick="buyNow('faceCream')">Buy Now</button> 
-
+<button type="button" disabled
+style="background:#082d1c; color:#d9b65b;
+border:1px solid #d9b65b; padding:12px 30px;
+border-radius:6px; cursor:not-allowed;
+font-weight:bold; opacity:1;">
+SOLD OUT
+</button>
   <p class="trust">
   ✔ 100% Natural Ingredients<br>
   ✔ Suitable for all lifestyles  
@@ -103,7 +123,7 @@
   <p>✔ Restores moisture and softness</p>
 <p>✔ Enhances natural skin glow</p>
 
-<select id="bodyLotion">
+<select id="bodyLotion" disabled>
   <option value="https://buy.stripe.com/aFacN51hMdna1cWb6N1wY08">250ml - £160</option>
   <option value="https://buy.stripe.com/6oUfZh7Ga0Ao9Jsa2J1wY04">150ml - £85</option>
   <option value="https://buy.stripe.com/dRmdR9bWq6YMf3Ma2J1wY02">120ml - £75</option>
@@ -111,10 +131,16 @@
 </select>
 
 <p style="font-size:13px; color:#b48a5a; font-weight:500;">
-  Limited availability • Small batch production
+  Temporarily unavailable • Small batch production
 </p>
 
-<button onclick="buyNow('bodyLotion')">Buy Now</button>
+<button type="button" disabled
+style="background:#082d1c; color:#d9b65b;
+border:1px solid #d9b65b; padding:12px 30px;
+border-radius:6px; cursor:not-allowed;
+font-weight:bold; opacity:1;">
+SOLD OUT
+</button>
 
  <p class="trust">
   ✔ 100% Natural Ingredients<br>
@@ -140,16 +166,22 @@
   <p>✔ Supports circulation & skin smoothing</p>
 <p>✔ Rich in collagen-boosting vitamins & antioxidants</p>
 
-   <select id="Botanical Massage Oil">
+   <select id="Botanical Massage Oil" disabled>
     <option value="https://buy.stripe.com/9B64gz5y296UbRA6Qx1wY07">5ml - £13</option>
     <option value="https://buy.stripe.com/28E14nd0ubf2g7Q0s91wY00">10ml - £21</option>
     <option value="https://buy.stripe.com/dRmfZhf8Cbf2dZIfn31wY09">20ml - £28</option>
   </select>
 
  <p style="font-size:13px; color:#b48a5a; font-weight:500;">
-  Limited availability • Small batch production
+  Temporarily unavailable • Small batch production
 </p>
- <button onclick="buyNow('Botanical Massage Oil')">Buy Now</button> 
+ <button type="button" disabled
+style="background:#082d1c; color:#d9b65b;
+border:1px solid #d9b65b; padding:12px 30px;
+border-radius:6px; cursor:not-allowed;
+font-weight:bold; opacity:1;">
+SOLD OUT
+</button> 
 
   <p class="trust">
   ✔ 100% Natural Ingredients<br>
@@ -178,17 +210,23 @@
 
   <p>Hydrating botanical blend for smooth, radiant skin.</p>
 
-   <select id="footLotion">
+   <select id="footLotion" disabled>
     <option value="https://buy.stripe.com/aFaaEX8KefvibRA7UB1wY06">80ml - £48</option>
     <option value="https://buy.stripe.com/aFa3cv4tY0Ao4p81wd1wY05">30ml - £18</option>
     <option value="https://buy.stripe.com/00w9ATe4ybf24p85Mt1wY01">20ml - £12</option>
   </select>
 
 <p style="font-size:13px; color:#b48a5a; font-weight:500;">
-  Limited availability • Small batch production
+  Temporarily unavailable • Small batch production
 </p>
 
-<button onclick="buyNow('footLotion')">Buy Now</button>
+<button type="button" disabled
+style="background:#082d1c; color:#d9b65b;
+border:1px solid #d9b65b; padding:12px 30px;
+border-radius:6px; cursor:not-allowed;
+font-weight:bold; opacity:1;">
+SOLD OUT
+</button>
 
  <p class="trust">
   ✔ 100% Natural Ingredients<br>
@@ -217,9 +255,13 @@ Restore your skin with nutrient-rich tropical botanicals.
 ✨ Anti-aging • Skin repair • Deep hydration
 </p>
 
-  <button disabled style="background:#ccc; cursor:not-allowed; border-radius:30px; padding:12px 18px;">
-    Coming Soon
-  </button>
+  <button type="button" disabled
+style="background:#082d1c; color:#d9b65b;
+border:1px solid #d9b65b; padding:12px 30px;
+border-radius:6px; cursor:not-allowed;
+font-weight:bold; opacity:1;">
+COMING SOON
+</button>
 </div>
 
   <div class="product">
@@ -242,14 +284,18 @@ Restore your skin with nutrient-rich tropical botanicals.
 </p>
   
 
-  <button disabled style="background:#ccc; cursor:not-allowed; border-radius:30px; padding:12px 18px;">
-    Coming Soon
-  </button>
+  <button type="button" disabled
+style="background:#082d1c; color:#d9b65b;
+border:1px solid #d9b65b; padding:12px 30px;
+border-radius:6px; cursor:not-allowed;
+font-weight:bold; opacity:1;">
+COMING SOON
+</button>
 </div>
 
-  <script> {
-  var url = document.getElementById(selectId).value;
-  window.location.href = url;
+  <script>
+function buyNow(selectId) {
+    alert("Our botanical skincare products are temporarily unavailable. Please check back soon.");
 }
 </script>
 
