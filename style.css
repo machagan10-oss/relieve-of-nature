@@ -1430,3 +1430,148 @@ h1, h2, h3, h4, h5, h6 {
         padding: 20px 15px;
     }
 }
+
+/* ======================================
+   RELIEVE OF NATURE - LUXURY CONTACT PAGE
+   ====================================== */
+
+.ron-contact {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 60px 25px;
+    box-sizing: border-box;
+}
+
+.ron-contact-intro {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.ron-contact-eyebrow {
+    color: #96752c;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 3px;
+}
+
+.ron-contact h1 {
+    color: #123e2c;
+    font-family: Georgia, serif;
+    font-size: 42px;
+    margin: 20px 0;
+}
+
+.ron-contact h2 {
+    color: #123e2c;
+    font-family: Georgia, serif;
+    font-size: 26px;
+}
+
+.ron-contact p {
+    color: #555;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.ron-contact .ron-contact-eyebrow {
+    color: #96752c;
+    font-size: 12px;
+}
+
+.ron-contact-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 30px;
+}
+
+.ron-contact-card {
+    background: #ffffff;
+    border: 1px solid #d9b65b;
+    border-radius: 16px;
+    padding: 35px 25px;
+    text-align: center;
+    box-shadow: 0 8px 25px rgba(8, 45, 28, 0.06);
+}
+
+.ron-contact-icon {
+    color: #b49345;
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.ron-contact-button {
+    display: inline-block;
+    background: #123e2c;
+    color: #ffffff;
+    padding: 14px 35px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: 600;
+    margin: 15px 0;
+    transition: background 0.3s ease;
+}
+
+.ron-contact-button:hover {
+    background: #d9b65b;
+    color: #082d1c;
+}
+
+.ron-contact .ron-contact-email {
+    color: #123e2c;
+    font-weight: 600;
+    overflow-wrap: anywhere;
+}
+
+.ron-delivery-details {
+    background: #f4f8f4;
+    border-radius: 12px;
+    padding: 15px;
+    margin-top: 20px;
+}
+
+.ron-delivery-details strong {
+    color: #123e2c;
+}
+
+.ron-contact .ron-delivery-note {
+    font-size: 13px;
+    font-style: italic;
+}
+
+.ron-contact-closing {
+    text-align: center;
+    margin-top: 45px;
+    padding: 30px 15px;
+    border-top: 1px solid #d9b65b;
+}
+
+.ron-contact-closing h2 {
+    color: #96752c;
+}
+
+/* Mobile responsive layout */
+
+@media (max-width: 768px) {
+
+    .ron-contact {
+        padding: 35px 15px;
+    }
+
+    .ron-contact-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .ron-contact h1 {
+        font-size: 32px;
+    }
+
+    .ron-contact h2 {
+        font-size: 24px;
+    }
+
+    .ron-contact-card {
+        padding: 25px 18px;
+    }
+
+}
