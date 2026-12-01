@@ -1311,3 +1311,122 @@ footer.ron-footer .ron-footer-bottom {
         font-size: 16px;
     }
 }
+
+/* Relieve of Nature - Luxury Heading Colours */
+
+h1, h2, h3, h4, h5, h6 {
+    color: #194331;
+}
+
+.ron-footer h1,
+.ron-footer h2,
+.ron-footer h3,
+.ron-footer h4,
+.ron-footer h5,
+.ron-footer h6 {
+    color: #D9B65B !important;
+}
+
+/* About Page - Interactive Story and Founder */
+
+.about-founder {
+    max-width: 1100px;
+    margin: 0 auto !important;
+    padding: 35px 20px 50px !important;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+.about-founder h2 {
+    color: #194331 !important;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.about-toggle-buttons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin: 25px 0;
+}
+
+.about-toggle-buttons button {
+    border: 1px solid transparent;
+    border-radius: 30px;
+    padding: 13px 28px;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    cursor: pointer;
+    transition: background 0.3s, color 0.3s;
+}
+
+.about-toggle-buttons .story-label {
+    background: #194331;
+    color: #FFFFFF;
+}
+
+.about-toggle-buttons .founder-label {
+    background: #D9B65B;
+    color: #082D1C;
+}
+
+.about-toggle-buttons button:hover,
+.about-toggle-buttons button[aria-expanded="true"] {
+    background: #082D1C;
+    color: #D9B65B;
+    border-color: #D9B65B;
+}
+
+.about-toggle-buttons button:focus-visible {
+    outline: 3px solid #B08D3E;
+    outline-offset: 4px;
+}
+
+.about-panel[hidden] {
+    display: none !important;
+}
+
+.about-panel:not([hidden]) {
+    display: block !important;
+    max-width: 850px;
+    margin: 25px auto 0;
+    padding: 30px;
+    background: #FFFFFF;
+    border: 1px solid #D9B65B;
+    border-radius: 15px;
+    box-sizing: border-box;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+}
+
+.about-panel p {
+    line-height: 1.8;
+    margin-bottom: 18px;
+}
+
+/* About Page - Mobile Display */
+
+@media (max-width: 768px) {
+
+    .about-founder {
+        padding: 25px 15px 35px !important;
+    }
+
+    .about-founder h2 {
+        font-size: 24px;
+    }
+
+    .about-toggle-buttons {
+        gap: 10px;
+    }
+
+    .about-toggle-buttons button {
+        padding: 12px 20px;
+        font-size: 12px;
+    }
+
+    .about-panel:not([hidden]) {
+        padding: 20px 15px;
+    }
+}
