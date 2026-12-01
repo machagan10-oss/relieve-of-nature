@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Relieve of Nature</title>
+<title>Shopping Bag - Relieve of Nature</title>
 <link rel="stylesheet" href="style.css">
 
 
@@ -35,13 +35,65 @@
 </nav>
 </header> 
 
-<h1 class="page-title">Your Cart</h1>
+<main class="ron-cart">
 
-<div id="cart-items"></div>
+    <div class="ron-cart-intro">
 
-<h2 id="total"></h2>
+        <p class="ron-cart-eyebrow">
+            NATURE • SCIENCE • WELLBEING
+        </p>
 
-<button onclick="checkout()">Proceed to Checkout</button>
+        <h1>Your Shopping Bag</h1>
+
+        <p>Discover the luxury of tropical botanical skincare.</p>
+
+    </div>
+
+    <div class="ron-cart-card">
+
+        <div id="cart-items"></div>
+
+        <div id="ron-empty-cart">
+
+            <div class="ron-cart-icon">&#9825;</div>
+
+            <h2>Your shopping bag is empty</h2>
+
+            <p>Explore our collection of luxurious botanical skincare products.</p>
+
+            <a href="shop.html" class="ron-continue-shopping">
+                Continue Shopping
+            </a>
+
+        </div>
+
+        <div class="ron-cart-summary">
+
+            <h2 id="total">Total: £0.00</h2>
+
+            <button id="ron-checkout-button"
+                    class="ron-checkout-button"
+                    disabled>
+                Proceed to Checkout
+            </button>
+
+            <p class="ron-cart-note">
+                Online purchasing is temporarily unavailable.
+            </p>
+
+        </div>
+
+    </div>
+
+    <div class="ron-cart-closing">
+
+        <h2>FOREVER YOUNG</h2>
+
+        <p>Tropical Botanicals for Radiant Skin</p>
+
+    </div>
+
+</main>
 
 <script src="cart.js"></script>
 
