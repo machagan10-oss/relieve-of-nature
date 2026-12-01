@@ -23,17 +23,18 @@ let total = 0;
 
 cart.forEach(item=>{
 let div = document.createElement("div");
-div.textContent = item.name + " - $" + item.price;
+div.textContent = item.name + " - £" + Number(item.price).toFixed(2);
 container.appendChild(div);
-total += item.price;
+total += Number(item.price);
 });
 
 let totalEl = document.getElementById("total");
-if(totalEl) totalEl.textContent = "Total: $" + total;
+if(totalEl) totalEl.textContent = "Total: £" + total.toFixed(2);
 }
 
 function checkout(){
-alert("Checkout system will connect to Stripe / PayPal / Google Pay in the live version.");
+    // Online purchasing is temporarily disabled.
+    return;
 }
 
 updateCartCount();
