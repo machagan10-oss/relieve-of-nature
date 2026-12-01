@@ -97,63 +97,135 @@
 
 <section class="about-founder">
 
-  <div class="story-label">OUR STORY</div>
+    <h2>Where Tradition Meets Botanical Science</h2>
 
-  <div class="founder-label">THE FOUNDER</div>
+    <p>Discover the heritage and inspiration behind Relieve of Nature.</p>
 
-  <h1>Where Tradition Meets Botanical Science</h1>
+    <div class="about-toggle-buttons">
 
-  <div class="about-content">
+        <button type="button"
+                class="story-label"
+                aria-controls="ourStory"
+                aria-expanded="false"
+                onclick="toggleAboutPanel('ourStory', this)">
+            OUR STORY
+        </button>
 
-    <p>
-      Relieve of Nature was born from a lifelong connection to botanicals,
-      natural wellness, and the belief that nature offers some of the most
-      remarkable ingredients for healthy, radiant skin.
-    </p>
+        <button type="button"
+                class="founder-label"
+                aria-controls="ourFounder"
+                aria-expanded="false"
+                onclick="toggleAboutPanel('ourFounder', this)">
+            THE FOUNDER
+        </button>
 
-    <p>
-      Growing up, I was surrounded by botanical and herbal knowledge that had
-      been carefully passed down through generations of my family. This knowledge
-      was not simply a tradition—it was a way of life. For many years, my family
-      has been involved in a botanical and herbal business built upon the wisdom
-      and experience handed down by our elders, preserving a deep respect for
-      nature and the value of carefully selected botanical ingredients.
-    </p>
+    </div>
 
-    <p>
-      Alongside this heritage, I pursued a professional career in health science and fitness
-      (nutritional science and its relation to botanical and herbs). Attaining extensive 
-      knowledge of human wellbeing, nutritional science, and the role that natural compounds 
-      can play insupporting a healthy lifestyle. This combination of traditional botanical
-      understanding and modern scientific wellness education inspired a vision: to create
-      skincare products that honour both nature and science.
-    </p>
+    <div id="ourStory" class="about-content about-panel" hidden>
 
-    <p>
-      Relieve of Nature brings together modern scientific and wellness understanding 
-      and generations of botanical heritage knowledge, with amodern appreciation for 
-      ingredient quality, formulation, and self-care.
-      Every product is inspired by carefully selected tropical botanicals chosen
-      for their natural properties, rich history of use, and ability to elevate
-      the daily skincare experience.
-       </p>
+        <h2>Our Story</h2>
 
-    <p>
-      Our mission is simple: to create luxurious botanical skincare that
-      celebrates nature, respects tradition, and encourages moments of daily
-      nourishment, confidence, and wellbeing.
-    </p>
+        <p>
+            Relieve of Nature was born from a lifelong connection
+            to botanicals, natural wellness, and the belief that
+            nature offers some of the most remarkable ingredients
+            for healthy, radiant skin.
+        </p>
 
-    <p>
-      Relieve of Nature is more than skincare. It is the continuation of a
-      botanical journey that began generations ago and continues today through
-      products inspired by nature's most remarkable ingredients.
-    </p>
+        <p>
+            Relieve of Nature brings together modern scientific
+            and wellness understanding and generations of botanical
+            heritage knowledge, with a modern appreciation for
+            ingredient quality, formulation, and self-care.
+        </p>
 
-  </div>
+        <p>
+            Every product is inspired by carefully selected tropical
+            botanicals chosen for their natural properties, rich
+            history of use, and ability to elevate the daily
+            skincare experience.
+        </p>
 
-</section>  
+        <p>
+            Our mission is simple: to create luxurious botanical
+            skincare that celebrates nature, respects tradition,
+            and encourages moments of daily nourishment,
+            confidence, and wellbeing.
+        </p>
 
+        <p>
+            Relieve of Nature is more than skincare. It is the
+            continuation of a botanical journey that began
+            generations ago and continues today through products
+            inspired by nature's most remarkable ingredients.
+        </p>
+
+    </div>
+
+    <div id="ourFounder" class="about-content about-panel" hidden>
+
+        <h2>The Founder</h2>
+
+        <p>
+            Growing up, I was surrounded by botanical and herbal
+            knowledge that had been carefully passed down through
+            generations of my family.
+        </p>
+
+        <p>
+            This knowledge was not simply a tradition—it was a way
+            of life. For many years, my family has been involved
+            in a botanical and herbal business built upon the
+            wisdom and experience handed down by our elders,
+            preserving a deep respect for nature and the value
+            of carefully selected botanical ingredients.
+        </p>
+
+        <p>
+            Alongside this heritage, I pursued a professional
+            career in health science and fitness, including
+            nutritional science and its relationship with
+            botanicals and herbs.
+        </p>
+
+        <p>
+            Through my professional journey, I gained extensive
+            knowledge of human wellbeing, nutritional science,
+            and the role that natural compounds can play in
+            supporting a healthy lifestyle.
+        </p>
+
+        <p>
+            This combination of traditional botanical understanding
+            and modern scientific wellness education inspired
+            a vision: to create skincare products that honour
+            both nature and science.
+        </p>
+
+    </div>
+
+</section>
+
+<script>
+function toggleAboutPanel(panelId, button) {
+
+    const selectedPanel = document.getElementById(panelId);
+    const wasOpen = !selectedPanel.hidden;
+
+    document.querySelectorAll('.about-panel').forEach(panel => {
+        panel.hidden = true;
+    });
+
+    document.querySelectorAll('.about-toggle-buttons button').forEach(btn => {
+        btn.setAttribute('aria-expanded', 'false');
+    });
+
+    if (!wasOpen) {
+        selectedPanel.hidden = false;
+        button.setAttribute('aria-expanded', 'true');
+    }
+}
+</script>
 <script>
 function toggleMenu() {
   var menu = document.getElementById("navLinks");
