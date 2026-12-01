@@ -1228,3 +1228,26 @@ footer.ron-footer .ron-footer-bottom {
     margin: 10px 0;
     line-height: 1.6;
 }
+
+/* Botanical Image and Card Alignment */
+
+.botanicals {
+    align-items: start;
+}
+
+.botanicals .botanical-item {
+    height: auto !important;
+    min-height: 0 !important;
+    box-sizing: border-box;
+    justify-content: flex-start;
+}
+
+.botanicals .botanical-image {
+    display: block;
+    width: 100%;
+    height: 180px !important;
+    object-fit: contain;
+    object-position: center;
+    margin: 0 auto 15px;
+    flex-shrink: 0;
+}
