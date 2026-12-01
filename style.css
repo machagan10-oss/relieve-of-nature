@@ -1575,3 +1575,164 @@ h1, h2, h3, h4, h5, h6 {
     }
 
 }
+
+/* ======================================
+   RELIEVE OF NATURE - LUXURY SHOPPING BAG
+   ====================================== */
+
+.ron-cart {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 60px 25px;
+    box-sizing: border-box;
+}
+
+.ron-cart-intro {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.ron-cart-eyebrow {
+    color: #96752c;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 3px;
+}
+
+.ron-cart h1 {
+    color: #123e2c;
+    font-family: Georgia, serif;
+    font-size: 42px;
+    margin: 20px 0;
+}
+
+.ron-cart h2 {
+    color: #123e2c;
+    font-family: Georgia, serif;
+    font-size: 26px;
+}
+
+.ron-cart p {
+    color: #555;
+    line-height: 1.8;
+}
+
+.ron-cart .ron-cart-eyebrow {
+    color: #96752c;
+}
+
+.ron-cart-card {
+    background: #ffffff;
+    border: 1px solid #d9b65b;
+    border-radius: 16px;
+    padding: 40px;
+    box-shadow: 0 8px 25px rgba(8,45,28,0.06);
+}
+
+#ron-empty-cart {
+    text-align: center;
+    padding: 20px 10px 35px;
+}
+
+.ron-cart-icon {
+    color: #b49345;
+    font-size: 60px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.ron-continue-shopping {
+    display: inline-block;
+    background: #123e2c;
+    color: #ffffff;
+    padding: 14px 35px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: 600;
+    margin-top: 20px;
+    transition: background 0.3s ease;
+}
+
+.ron-continue-shopping:hover {
+    background: #d9b65b;
+    color: #082d1c;
+}
+
+.ron-cart-summary {
+    border-top: 1px solid #d9b65b;
+    padding-top: 25px;
+    text-align: center;
+}
+
+.ron-cart-summary #total {
+    color: #123e2c;
+    font-size: 28px;
+    margin-bottom: 25px;
+}
+
+.ron-checkout-button {
+    width: 100%;
+    max-width: 400px;
+    background: #123e2c;
+    color: #ffffff;
+    border: none;
+    border-radius: 30px;
+    padding: 16px 25px;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.ron-checkout-button:disabled {
+    background: #e1e7e2;
+    color: #68736b;
+    cursor: not-allowed;
+    opacity: 1;
+}
+
+.ron-cart .ron-cart-note {
+    font-size: 13px;
+    font-style: italic;
+    margin-top: 15px;
+}
+
+.ron-cart-closing {
+    text-align: center;
+    margin-top: 40px;
+    padding: 20px;
+}
+
+.ron-cart-closing h2 {
+    color: #96752c;
+    letter-spacing: 4px;
+    font-size: 22px;
+}
+
+/* Mobile responsive shopping bag */
+
+@media (max-width: 768px) {
+
+    .ron-cart {
+        padding: 35px 15px;
+    }
+
+    .ron-cart h1 {
+        font-size: 32px;
+    }
+
+    .ron-cart h2 {
+        font-size: 23px;
+    }
+
+    .ron-cart-card {
+        padding: 25px 18px;
+    }
+
+    .ron-continue-shopping {
+        padding: 12px 25px;
+    }
+
+    .ron-cart-summary #total {
+        font-size: 24px;
+    }
+
+}
