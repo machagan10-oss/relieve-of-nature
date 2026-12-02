@@ -13,32 +13,60 @@
 
 <body class="legal-page">
 
-<header class="legal-header">
+<nav class="navbar" aria-label="Main navigation">
 
-    <nav class="legal-nav" aria-label="Main navigation">
-
+    <div class="logo">
         <a href="index.html">
             <img src="relieve-logo-gold.png"
                  alt="Relieve of Nature Logo"
                  class="brand-logo">
         </a>
-
-        <div class="legal-nav-links">
-            <a href="index.html">Home</a>
-            <a href="shop.html">Shop</a>
-            <a href="botanicals.html">Botanicals</a>
-            <a href="about.html">About</a>
-            <a href="contact.html">Contact</a>
-        </div>
-
-    </nav>
-
-    <div class="legal-heading">
-        <h1>Terms &amp; Conditions</h1>
-        <p>NATURE • SCIENCE • WELLBEING</p>
     </div>
 
-</header>
+    <div class="menu-toggle" onclick="toggleMenu()">
+        ☰
+    </div>
+
+    <div class="nav-links" id="navLinks">
+
+        <a href="index.html">Home</a>
+        <a href="shop.html">Shop</a>
+        <a href="botanicals.html">Botanicals</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+
+    </div>
+
+    <a href="cart.html" class="nav-shopping-bag"
+       aria-label="View shopping bag">
+
+        <svg width="26" height="26" viewBox="0 0 24 24"
+             fill="none" stroke="currentColor"
+             stroke-width="1.6" stroke-linecap="round"
+             stroke-linejoin="round" aria-hidden="true">
+
+            <path d="M4 7h16l1 14H3L4 7z"/>
+            <path d="M8 9V5a4 4 0 0 1 8 0v4"/>
+
+        </svg>
+
+        <span id="cart-count">0</span>
+
+    </a>
+
+</nav>
+
+<div class="ron-legal-intro">
+
+    <p class="ron-legal-eyebrow">
+        NATURE • SCIENCE • WELLBEING
+    </p>
+
+    <h1>Terms &amp; Conditions</h1>
+
+    <p>Transparency, trust and commitment to our customers.</p>
+
+</div>
 
 <main class="legal-content">
 
@@ -355,7 +383,7 @@
             <h4>Trust &amp; Quality</h4>
 
             <p>✓ Made in England</p>
-            <p>✓ Secure Checkout</p>
+            <p>✓ Product Quality &amp; Safety</p>
             <p>✓ Small Batch Production</p>
             <p>✓ Carefully Selected Botanical Ingredients</p>
             <p>✓ Inspired by Tropical Plant Science</p>
@@ -380,6 +408,15 @@
     </div>
 
 </footer>
+
+<script>
+function toggleMenu() {
+    var menu = document.getElementById("navLinks");
+    menu.classList.toggle("active");
+}
+</script>    
+
+<script src="cart.js"></script>
 
 </body>
 </html>
