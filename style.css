@@ -1935,3 +1935,150 @@ h1, h2, h3, h4, h5, h6 {
         font-size: 20px;
     }
 }
+
+/* =====================================
+   RELIEVE OF NATURE - LUXURY SUCCESS PAGE
+   ===================================== */
+
+.ron-success {
+    display: block;
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 70px 20px;
+    box-sizing: border-box;
+    text-align: center;
+}
+
+.ron-success-intro {
+    margin-bottom: 40px;
+}
+
+.ron-success-eyebrow {
+    color: #A68A40;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 3px;
+    margin-bottom: 18px;
+}
+
+.ron-success-intro h1 {
+    color: #153E2D;
+    font-family: Georgia, serif;
+    font-size: 42px;
+    margin: 15px 0;
+}
+
+.ron-success-intro p {
+    line-height: 1.7;
+}
+
+.ron-success-card {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 60px 35px;
+    background: #FFFFFF;
+    border: 1px solid #D9B65B;
+    border-radius: 18px;
+    box-sizing: border-box;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.05);
+}
+
+.ron-success-icon {
+    color: #B49A50;
+    margin-bottom: 25px;
+}
+
+.ron-success-card h2 {
+    color: #153E2D;
+    font-family: Georgia, serif;
+    font-size: 28px;
+    margin-bottom: 25px;
+}
+
+.ron-success-card p {
+    color: #59645E;
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 18px;
+}
+
+.ron-success-button {
+    display: inline-block;
+    background: #153E2D;
+    color: #FFFFFF;
+    padding: 15px 30px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: 600;
+    margin-top: 20px;
+    transition: background 0.3s ease;
+}
+
+.ron-success-button:hover {
+    background: #B49A50;
+    color: #082D1C;
+}
+
+.ron-success-shop {
+    display: block;
+    color: #153E2D;
+    text-decoration: none;
+    font-weight: 600;
+    margin-top: 25px;
+}
+
+.ron-success-shop:hover {
+    text-decoration: underline;
+}
+
+.ron-success-signature {
+    margin-top: 65px;
+}
+
+.ron-success-signature h2 {
+    color: #A68A40;
+    font-family: Georgia, serif;
+    letter-spacing: 4px;
+    font-size: 24px;
+}
+
+.ron-success-signature p {
+    color: #59645E;
+    margin-top: 15px;
+}
+
+/* Mobile Success Page Layout */
+
+@media (max-width: 768px) {
+
+    .ron-success {
+        padding: 40px 15px;
+    }
+
+    .ron-success-intro h1 {
+        font-size: 32px;
+    }
+
+    .ron-success-card {
+        padding: 35px 20px;
+    }
+
+    .ron-success-card h2 {
+        font-size: 23px;
+    }
+
+    .ron-success-button {
+        width: 100%;
+        box-sizing: border-box;
+        padding: 15px;
+    }
+
+    .ron-success-signature {
+        margin-top: 40px;
+    }
+
+    .ron-success-signature h2 {
+        font-size: 20px;
+    }
+}
