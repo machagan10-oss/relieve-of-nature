@@ -4,7 +4,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Order Confirmation - Relieve of Nature</title>
+  <title>Thank You - Relieve of Nature</title>
   <link rel="stylesheet" href="/style.css">
 
 
@@ -21,7 +21,7 @@
          alt="Relieve of Nature Logo"
          style="height:60px; width:auto;">
   </a>
-</div>>
+</div>
 
   <div class="menu-toggle" onclick="toggleMenu()">
     ☰
@@ -34,29 +34,83 @@
     <a href="about.html">About</a>
     <a href="contact.html">Contact</a>
   </div>
+ <a href="cart.html" class="nav-shopping-bag"
+   aria-label="View shopping bag">
+
+    <svg width="26" height="26" viewBox="0 0 24 24"
+         fill="none" stroke="currentColor"
+         stroke-width="1.6" stroke-linecap="round"
+         stroke-linejoin="round" aria-hidden="true">
+
+        <path d="M4 7h16l1 14H3L4 7z"/>
+        <path d="M8 9V5a4 4 0 0 1 8 0v4"/>
+
+    </svg>
+
+    <span id="cart-count">0</span>
+
+</a> 
 </nav>
 
 
-<main class="order-success" style="display:block; width:100%; box-sizing:border-box; text-align:center; padding:80px 20px; background:#f5f8f4;">
+<main class="ron-success">
 
-    <img src="relieve-logo-gold.png"
-         alt="Relieve of Nature"
-         style="width:150px; height:auto; margin-bottom:25px;">
+    <div class="ron-success-intro">
 
-    <h1 style="color:#082D1C; margin-bottom:25px;">
-        Thank You for Your Order 🌿
-    </h1>
+        <p class="ron-success-eyebrow">
+            NATURE • SCIENCE • WELLBEING
+        </p>
 
-    <p>Your order has been received and is being processed.</p>
+        <h1>Thank You</h1>
 
-    <p>You will receive a confirmation email shortly.</p>
+        <p>Discover the beauty of nature, inspired by science.</p>
 
-    <p>We appreciate your support and look forward to delivering your botanical products.</p>
+    </div>
 
-    <a href="index.html"
-       style="display:inline-block; background:#D9B65B; color:#082D1C; padding:15px 30px; border-radius:6px; text-decoration:none; font-weight:bold; margin-top:25px;">
-        Return to Home
-    </a>
+    <div class="ron-success-card">
+
+        <div class="ron-success-icon">
+
+            <svg width="48" height="48" viewBox="0 0 24 24"
+                 fill="none" stroke="currentColor"
+                 stroke-width="1.5" stroke-linecap="round"
+                 stroke-linejoin="round" aria-hidden="true">
+
+                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78L12 21.23l8.84-8.84a5.5 5.5 0 0 0 0-7.78z"/>
+
+            </svg>
+
+        </div>
+
+        <h2>Thank You for Visiting Relieve of Nature</h2>
+
+        <p>We appreciate your interest in our luxury
+           tropical botanical skincare collection.</p>
+
+        <p>Online purchasing is temporarily unavailable
+           while we complete our final product quality
+           and safety preparations.</p>
+
+        <p>We look forward to welcoming you to a new
+           experience in botanical skincare.</p>
+
+        <a href="index.html" class="ron-success-button">
+            Return to Homepage
+        </a>
+
+        <a href="shop.html" class="ron-success-shop">
+            Explore Our Collection
+        </a>
+
+    </div>
+
+    <div class="ron-success-signature">
+
+        <h2>FOREVER YOUNG</h2>
+
+        <p>Tropical Botanicals for Radiant Skin</p>
+
+    </div>
 
 </main>
 
@@ -110,7 +164,7 @@ function toggleMenu() {
             <h4>Trust &amp; Quality</h4>
 
             <p>✓ Made in England</p>
-            <p>✓ Secure Checkout</p>
+            <p>✓ Product Quality &amp; Safety</p>
             <p>✓ Small Batch Production</p>
             <p>✓ Carefully Selected Botanical Ingredients</p>
             <p>✓ Inspired by Tropical Plant Science</p>
@@ -135,6 +189,8 @@ function toggleMenu() {
     </div>
 
 </footer> 
+
+  <script src="cart.js"></script>
 
 </body>
 </html>
