@@ -1736,3 +1736,56 @@ h1, h2, h3, h4, h5, h6 {
     }
 
 }
+
+/* Relieve of Nature - Navigation Shopping Bag */
+
+.navbar .nav-shopping-bag {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    color: #D9B65B;
+    text-decoration: none;
+    margin-left: 20px;
+    min-height: 44px;
+    min-width: 44px;
+    flex-shrink: 0;
+    transition: color 0.3s ease;
+}
+
+.nav-shopping-bag:hover {
+    color: #FFFFFF;
+}
+
+.nav-shopping-bag svg {
+    width: 26px;
+    height: 26px;
+}
+
+.nav-shopping-bag #cart-count {
+    background: #D9B65B;
+    color: #082D1C;
+    border-radius: 50%;
+    min-width: 20px;
+    height: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 11px;
+    font-weight: bold;
+}
+
+/* Mobile Shopping Bag */
+
+@media (max-width: 768px) {
+    .navbar .nav-shopping-bag {
+        display: inline-flex;
+        margin-left: auto;
+        margin-right: 10px;
+        order: 1;
+    }
+
+    .navbar .menu-toggle {
+        order: 2;
+    }
+}
