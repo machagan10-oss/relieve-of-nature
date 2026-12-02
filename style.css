@@ -1789,3 +1789,149 @@ h1, h2, h3, h4, h5, h6 {
         order: 2;
     }
 }
+
+/* =====================================
+   RELIEVE OF NATURE - LUXURY CHECKOUT
+   ===================================== */
+
+.ron-checkout {
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 70px 20px;
+    box-sizing: border-box;
+    text-align: center;
+}
+
+.ron-checkout-intro {
+    margin-bottom: 40px;
+}
+
+.ron-checkout-eyebrow {
+    color: #A68A40;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 3px;
+    margin-bottom: 18px;
+}
+
+.ron-checkout-intro h1 {
+    color: #153E2D;
+    font-family: Georgia, serif;
+    font-size: 42px;
+    margin: 15px 0;
+}
+
+.ron-checkout-intro p {
+    line-height: 1.7;
+}
+
+.ron-checkout-card {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 60px 35px;
+    background: #FFFFFF;
+    border: 1px solid #D9B65B;
+    border-radius: 18px;
+    box-sizing: border-box;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.05);
+}
+
+.ron-checkout-icon {
+    color: #B49A50;
+    margin-bottom: 25px;
+}
+
+.ron-checkout-card h2 {
+    color: #153E2D;
+    font-family: Georgia, serif;
+    font-size: 28px;
+    margin-bottom: 25px;
+}
+
+.ron-checkout-card p {
+    color: #59645E;
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 18px;
+}
+
+.ron-checkout-button {
+    display: inline-block;
+    background: #153E2D;
+    color: #FFFFFF;
+    padding: 15px 30px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: 600;
+    margin-top: 20px;
+    transition: background 0.3s ease;
+}
+
+.ron-checkout-button:hover {
+    background: #B49A50;
+    color: #082D1C;
+}
+
+.ron-checkout-shop {
+    display: block;
+    color: #153E2D;
+    text-decoration: none;
+    font-weight: 600;
+    margin-top: 25px;
+}
+
+.ron-checkout-shop:hover {
+    text-decoration: underline;
+}
+
+.ron-checkout-signature {
+    margin-top: 65px;
+}
+
+.ron-checkout-signature h2 {
+    color: #A68A40;
+    font-family: Georgia, serif;
+    letter-spacing: 4px;
+    font-size: 24px;
+}
+
+.ron-checkout-signature p {
+    color: #59645E;
+    margin-top: 15px;
+}
+
+/* Mobile Checkout Layout */
+
+@media (max-width: 768px) {
+
+    .ron-checkout {
+        padding: 40px 15px;
+    }
+
+    .ron-checkout-intro h1 {
+        font-size: 32px;
+    }
+
+    .ron-checkout-card {
+        padding: 35px 20px;
+    }
+
+    .ron-checkout-card h2 {
+        font-size: 23px;
+    }
+
+    .ron-checkout-button {
+        width: 100%;
+        box-sizing: border-box;
+        padding: 15px;
+    }
+
+    .ron-checkout-signature {
+        margin-top: 40px;
+    }
+
+    .ron-checkout-signature h2 {
+        font-size: 20px;
+    }
+}
