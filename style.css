@@ -2220,3 +2220,23 @@ h1, h2, h3, h4, h5, h6 {
         line-height: 1.8;
     }
 }
+
+/* =====================================
+   HOMEPAGE RAINFOREST SPACING REFINEMENT
+   ===================================== */
+
+.luxury-intro {
+    margin-bottom: 0;
+}
+
+.luxury-intro + .science-botany {
+    margin-top: 0;
+    padding-top: 0;
+    border-top: 3px solid #D9B65B;
+}
+
+.science-botany .rainforest-hero {
+    display: block;
+    margin-top: 0;
+    padding-top: 0;
+}
