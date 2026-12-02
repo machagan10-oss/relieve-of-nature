@@ -2082,3 +2082,141 @@ h1, h2, h3, h4, h5, h6 {
         font-size: 20px;
     }
 }
+
+/* =====================================
+   RELIEVE OF NATURE - LUXURY LEGAL PAGES
+   Privacy Policy & Terms and Conditions
+   ===================================== */
+
+.legal-page {
+    background: #F0F6F2;
+}
+
+/* Legal Page Introduction */
+
+.ron-legal-intro {
+    width: 100%;
+    padding: 55px 20px 35px;
+    box-sizing: border-box;
+    text-align: center;
+}
+
+.ron-legal-eyebrow {
+    color: #927637;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 3px;
+    margin-bottom: 18px;
+}
+
+.ron-legal-intro h1 {
+    color: #153E2D;
+    font-family: Georgia, serif;
+    font-size: 42px;
+    margin: 15px 0;
+}
+
+.ron-legal-intro p {
+    line-height: 1.7;
+}
+
+/* Main Legal Content */
+
+.legal-page .legal-content {
+    display: block;
+    width: calc(100% - 40px);
+    max-width: 1000px;
+    margin: 0 auto 65px;
+    padding: 50px 55px;
+    background: #FFFFFF;
+    border: 1px solid #D9B65B;
+    border-radius: 16px;
+    box-sizing: border-box;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.05);
+    text-align: left;
+    color: #39473F;
+    overflow-wrap: break-word;
+}
+
+.legal-page .legal-updated {
+    color: #927637;
+    font-size: 14px;
+    font-weight: 600;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #E4D7B2;
+    margin-bottom: 30px;
+}
+
+.legal-page .legal-content h2 {
+    color: #153E2D;
+    font-family: Georgia, serif;
+    font-size: 25px;
+    margin-top: 35px;
+    margin-bottom: 18px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #E4D7B2;
+}
+
+.legal-page .legal-content p {
+    font-size: 16px;
+    line-height: 1.85;
+    margin-bottom: 18px;
+}
+
+.legal-page .legal-content ul {
+    padding-left: 25px;
+    margin: 15px 0 25px;
+    list-style-type: disc;
+}
+
+.legal-page .legal-content li {
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 8px;
+}
+
+.legal-page .legal-content a {
+    color: #153E2D;
+    font-weight: 600;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.legal-page .legal-content a:hover {
+    color: #927637;
+}
+
+/* Mobile Legal Page Layout */
+
+@media (max-width: 768px) {
+
+    .ron-legal-intro {
+        padding: 40px 15px 25px;
+    }
+
+    .ron-legal-intro h1 {
+        font-size: 32px;
+    }
+
+    .ron-legal-eyebrow {
+        font-size: 11px;
+        letter-spacing: 2px;
+    }
+
+    .legal-page .legal-content {
+        width: calc(100% - 30px);
+        padding: 25px 20px;
+        margin-bottom: 40px;
+        border-radius: 12px;
+    }
+
+    .legal-page .legal-content h2 {
+        font-size: 22px;
+    }
+
+    .legal-page .legal-content p,
+    .legal-page .legal-content li {
+        font-size: 15px;
+        line-height: 1.8;
+    }
+}
