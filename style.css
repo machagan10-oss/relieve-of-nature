@@ -2240,3 +2240,104 @@ h1, h2, h3, h4, h5, h6 {
     margin-top: 0;
     padding-top: 0;
 }
+
+
+/* =========================================
+   RELIEVE OF NATURE - LUXURY SCIENCE SECTION
+   ========================================= */
+
+.science-botany .science-content {
+    width: 100%;
+    max-width: none;
+    box-sizing: border-box;
+    background: #F8F5EB;
+    padding: 65px 25px;
+    text-align: center;
+    color: #30483B;
+}
+
+.science-content .science-eyebrow {
+    color: #92752F;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 18px;
+}
+
+.science-content h2 {
+    font-family: Georgia, serif;
+    font-size: 38px;
+    font-weight: 600;
+    color: #123E2D;
+    margin: 0 0 20px;
+}
+
+.science-gold-divider {
+    width: 100px;
+    height: 3px;
+    background: #B49A50;
+    margin: 0 auto 30px;
+}
+
+.science-content p {
+    max-width: 1000px;
+    margin: 18px auto;
+    font-size: 17px;
+    line-height: 1.9;
+    color: #30483B;
+}
+
+.science-content h3 {
+    font-family: Georgia, serif;
+    font-size: 26px;
+    color: #92752F;
+    margin: 35px 0 25px;
+}
+
+.science-content .science-benefits {
+    list-style: none;
+    padding: 0;
+    margin: 20px auto 30px;
+    max-width: 750px;
+}
+
+.science-content .science-benefits li {
+    color: #123E2D;
+    font-size: 17px;
+    line-height: 1.7;
+    padding: 8px 0;
+}
+
+.science-benefits li::before {
+    content: "✓";
+    color: #92752F;
+    font-weight: bold;
+    margin-right: 12px;
+}
+
+/* Mobile responsiveness */
+
+@media (max-width: 768px) {
+
+    .science-botany .science-content {
+        padding: 40px 20px;
+    }
+
+    .science-content h2 {
+        font-size: 28px;
+    }
+
+    .science-content h3 {
+        font-size: 22px;
+    }
+
+    .science-content p,
+    .science-content .science-benefits li {
+        font-size: 16px;
+    }
+
+    .science-content .science-eyebrow {
+        font-size: 11px;
+        letter-spacing: 2px;
+    }
+}
