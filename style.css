@@ -2648,3 +2648,89 @@ section:has(> .ron-review-grid) {
         letter-spacing: 3px;
     }
 }
+
+/* =========================================
+   RELIEVE OF NATURE - CLOSING BRAND SECTION
+   ========================================= */
+
+.ron-closing-brand {
+    background: #f7f4e7;
+    text-align: center;
+    padding: 65px 25px;
+    border-top: 1px solid #d8cba3;
+    box-sizing: border-box;
+}
+
+.ron-closing-brand .ron-closing-eyebrow {
+    color: #91752c;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 3px;
+    margin: 0 0 18px;
+}
+
+.ron-closing-brand h2 {
+    color: #123e2d;
+    font-family: Georgia, serif;
+    font-size: 36px;
+    font-weight: 600;
+    margin: 0 0 18px;
+}
+
+.ron-closing-divider {
+    width: 65px;
+    height: 2px;
+    background: #b49a50;
+    margin: 0 auto 25px;
+}
+
+.ron-closing-brand .ron-closing-description {
+    max-width: 700px;
+    margin: 0 auto 30px;
+    color: #254b39;
+    font-size: 16px;
+    line-height: 1.9;
+}
+
+.ron-closing-brand .ron-closing-signature {
+    color: #91752c;
+    font-family: Georgia, serif;
+    font-size: 25px;
+    letter-spacing: 5px;
+    margin: 0 0 12px;
+}
+
+.ron-closing-brand .ron-closing-tagline {
+    color: #123e2d;
+    font-family: Georgia, serif;
+    font-size: 17px;
+    font-style: italic;
+    margin: 0;
+}
+
+/* Mobile responsiveness */
+
+@media (max-width: 768px) {
+
+    .ron-closing-brand {
+        padding: 45px 20px;
+    }
+
+    .ron-closing-brand h2 {
+        font-size: 28px;
+    }
+
+    .ron-closing-brand .ron-closing-description {
+        font-size: 15px;
+    }
+
+    .ron-closing-brand .ron-closing-signature {
+        font-size: 21px;
+        letter-spacing: 3px;
+    }
+
+    .ron-closing-brand .ron-closing-eyebrow {
+        font-size: 10px;
+        letter-spacing: 2px;
+    }
+}
