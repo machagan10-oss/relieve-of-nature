@@ -2481,3 +2481,170 @@ section:has(> .ron-review-grid) {
         padding: 40px 0;
     }
 }
+
+/* ========================================
+   LUXURY FEATURED PRODUCT SECTION
+   RELIEVE OF NATURE
+======================================== */
+
+.featured-product {
+    display: grid;
+    grid-template-columns: 1.1fr 1fr;
+    align-items: center;
+    gap: 60px;
+    background: #f7f5e8;
+    padding: 80px 7%;
+    width: 100%;
+    max-width: none;
+    box-sizing: border-box;
+}
+
+/* Featured product image */
+
+.featured-product .featured-image {
+    width: 100%;
+    max-width: none;
+    text-align: center;
+}
+
+.featured-product .featured-image img {
+    display: block;
+    width: 100%;
+    max-width: 650px;
+    height: auto;
+    object-fit: contain;
+    margin: 0 auto;
+    border: 2px solid #c5a653;
+    border-radius: 14px;
+    box-sizing: border-box;
+    box-shadow: 0 12px 30px rgba(11, 48, 33, 0.12);
+}
+
+.featured-image-note {
+    font-size: 12px;
+    color: #657067;
+    margin-top: 14px;
+    font-style: italic;
+}
+
+/* Featured product information */
+
+.featured-product .featured-text {
+    width: 100%;
+    max-width: 600px;
+    color: #183f30;
+}
+
+.featured-product .featured-label {
+    color: #8c7134;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+
+.featured-product .featured-text h2 {
+    font-family: Georgia, serif;
+    font-size: 42px;
+    line-height: 1.2;
+    color: #123e2d;
+    margin-bottom: 18px;
+}
+
+.featured-gold-line {
+    width: 75px;
+    height: 2px;
+    background: #c5a653;
+    margin: 20px 0 25px;
+}
+
+.featured-product .featured-text p {
+    font-size: 16px;
+    line-height: 1.9;
+}
+
+.featured-product .featured-text ul {
+    list-style: none;
+    padding: 0;
+    margin: 25px 0;
+}
+
+.featured-product .featured-text li {
+    color: #183f30;
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 10px;
+}
+
+/* Forever Young brand signature */
+
+.featured-product .featured-signature {
+    font-family: Georgia, serif;
+    font-size: 27px;
+    letter-spacing: 4px;
+    color: #8c7134;
+    margin-top: 30px;
+    margin-bottom: 8px;
+}
+
+.featured-product .featured-tagline {
+    font-family: Georgia, serif;
+    font-style: italic;
+    color: #183f30;
+    margin-bottom: 25px;
+}
+
+/* Luxury gold button */
+
+.featured-product .featured-button {
+    display: inline-block;
+    background: linear-gradient(
+        135deg, #d4b45e, #e5ca83
+    );
+    color: #0b3021;
+    padding: 15px 30px;
+    border: 1px solid #c5a653;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+.featured-product .featured-button:hover {
+    background: #123e2d;
+    color: #f7f5e8;
+}
+
+/* Mobile responsive layout */
+
+@media (max-width: 768px) {
+
+    .featured-product {
+        grid-template-columns: 1fr;
+        gap: 35px;
+        padding: 45px 6%;
+    }
+
+    .featured-product .featured-image img {
+        width: 100%;
+        max-width: 500px;
+    }
+
+    .featured-product .featured-text {
+        max-width: 100%;
+        text-align: center;
+    }
+
+    .featured-product .featured-text h2 {
+        font-size: 32px;
+    }
+
+    .featured-gold-line {
+        margin: 20px auto 25px;
+    }
+
+    .featured-product .featured-signature {
+        font-size: 23px;
+        letter-spacing: 3px;
+    }
+}
